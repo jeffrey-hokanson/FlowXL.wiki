@@ -12,4 +12,4 @@ All API calls have the following headers:
 
 Jobs can be viewed, created, and manipulated.
 
-### GET /jobs/<int:job_id>###
+### GET /jobs/*int:job_id* ###
