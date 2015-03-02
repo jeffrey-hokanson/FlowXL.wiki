@@ -22,10 +22,10 @@ Function users to get the details of a job with integer ID *job_id*.
     "files" : [ "file1.bbq",
                 "file2.wtf"
               ],
-    "columns" : [
-                   { "name": "col1", "files" : [ "file1.bbq", "file2.wtf" ] },
-                   { "name": "col2", "files" : [ "file2.wtf" ] },
-                   { "name": "col3", "files" : [ "file1.bbq" ] }
+    "markers" : [
+                   { "name": "CD45", "files" : [ "file1.bbq", "file2.wtf" ] },
+                   { "name": "CD12b", "files" : [ "file2.wtf" ] },
+                   { "name": "CD8a", "files" : [ "file1.bbq" ] }
                 ],
     "active" : {"col1": true, "col2": false}
 }
