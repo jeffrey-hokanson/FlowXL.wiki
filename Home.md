@@ -33,7 +33,6 @@ Function users to get the details of a job with integer ID *job_id*.
 
 ### PUT /jobs/*int:job_id*/active ###
 Updates the set of active markers in `job_id`.
-```
-json
+```json
 {"CD45": true, "CD12b": false, "CD8a": false}
 ```
