@@ -27,6 +27,13 @@ Function users to get the details of a job with integer ID *job_id*.
                    { "name": "CD12b", "files" : [ "file2.wtf" ] },
                    { "name": "CD8a", "files" : [ "file1.bbq" ] }
                 ],
-    "active" : {"col1": true, "col2": false}
+    "active" : {"CD45": true, "CD12b": false, "CD8a": false}
 }
+```
+
+### PUT /jobs/*int:job_id*/active ###
+Updates the set of active markers in `job_id`.
+```
+json
+{"CD45": true, "CD12b": false, "CD8a": false}
 ```
