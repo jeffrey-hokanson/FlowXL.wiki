@@ -36,3 +36,7 @@ Updates the set of active markers in `job_id`.
 ```json
 {"CD45": true, "CD12b": false, "CD8a": false}
 ```
+
+
+### GET /jobs/*int:job_id*/subscribe ###
+Information communicated from the server to the client.
